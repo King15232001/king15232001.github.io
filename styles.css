@@ -993,3 +993,15 @@ dialog .links {
     transition: none !important;
   }
 }
+
+.tabs{flex-wrap:wrap;max-width:100%;border-radius:22px}
+#market-tide{grid-column:1/-1;display:grid;grid-template-columns:1.12fr 1fr;align-items:center;background:linear-gradient(115deg,#0d2834,#0d142a 75%)}
+#market-tide[hidden]{display:none}
+#market-tide .screen{width:100%;background:linear-gradient(135deg,#235961,#192746);aspect-ratio:1.65}
+#market-tide .category{color:#71eccb}
+#market-tide .project-info{padding:clamp(20px,3vw,48px)}
+#market-tide .links{margin-top:16px;flex-wrap:wrap}
+@keyframes appearProject{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:no-preference){.projects article:not([hidden]){animation:appearProject .4s ease-out}}
+@media(max-width:780px){#market-tide{display:flex}.tabs button{padding:8px 10px}.tabs{border-radius:16px}}
+@media(max-width:480px){.tabs{display:grid;grid-template-columns:1fr 1fr;width:100%}.tabs button{min-height:40px}}

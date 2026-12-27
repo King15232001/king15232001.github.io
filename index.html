@@ -6,7 +6,7 @@
     <title>Yogesh Gupta | Data Analyst in Jaipur</title>
     <meta
       name="description"
-      content="Yogesh Gupta’s portfolio of SQL, Python, Power BI and Tableau work. Explore seven projects in analytics, market research and applied AI."
+      content="Yogesh Gupta’s portfolio of SQL, Python, Power BI and Tableau work. Explore eight projects in SEO, analytics, market research and applied AI."
     />
     <meta name="theme-color" content="#060916" />
     <link rel="icon" href="assets/yg.svg" type="image/svg+xml" />
@@ -14,7 +14,7 @@
     <meta property="og:title" content="Yogesh Gupta | Data Analyst" />
     <meta
       property="og:description"
-      content="Seven projects in analytics, market research and applied AI."
+      content="Eight projects in SEO, analytics, market research and applied AI."
     />
     <meta
       property="og:image"
@@ -22,6 +22,17 @@
     />
     <meta property="og:url" content="https://king15232001.github.io/" />
     <link rel="stylesheet" href="styles.css" />
+    <style>
+#searchfold{grid-column:1/-1;display:grid;grid-template-columns:1.14fr 1fr;align-items:center;background:linear-gradient(125deg,#36294d,#13172c 76%);scroll-margin-top:100px}
+#searchfold[hidden]{display:none}
+#searchfold .screen{background:linear-gradient(120deg,#8765bb,#ffc791);width:100%;aspect-ratio:1.63}
+#searchfold .category{color:#ffd3ae}
+#searchfold .project-info{padding:clamp(20px,3vw,42px)}
+#searchfold .links{flex-wrap:wrap;gap:14px;margin-top:20px}
+#searchfold .links a:last-child{color:#ffd3ae}
+@media(max-width:780px){#searchfold{display:flex}}
+@media(max-width:480px){.tabs button:last-child{grid-column:span 2}}
+    </style>
     <script defer src="site.js"></script>
   </head>
   <body id="top">
@@ -322,16 +333,43 @@
               Projects
             </h2>
             <div class="tabs" role="group" aria-label="Filter projects">
-              <button aria-pressed="true" data-filter="all">All seven</button
+              <button aria-pressed="true" data-filter="all">All eight</button
               ><button aria-pressed="false" data-filter="analytics">
                 Analytics</button
-              ><button aria-pressed="false" data-filter="ai">AI systems</button><button aria-pressed="false" data-filter="personal">Personal</button>
+              ><button aria-pressed="false" data-filter="ai">AI systems</button><button aria-pressed="false" data-filter="personal">Personal</button><button aria-pressed="false" data-filter="seo">SEO</button>
             </div>
           </div>
           <p class="context">
-            The analytics and AI demos use simulated data. My personal project, Market Tide, also connects to public market feeds.
+            Searchfold uses a simulated hotel case study and accepts your own search queries. Market Tide also connects to public market feeds.
           </p>
           <div class="projects">
+            <article data-type="seo" id="searchfold">
+              <button class="screen" data-study aria-label="Read the Searchfold SEO case study">
+                <img src="assets/searchfold.png" alt="Searchfold organic performance dashboard with a Jaipur skyline illustration">
+              </button>
+              <div class="project-info">
+                <span class="category">SEO &amp; digital marketing · Personal project</span>
+                <h3>Searchfold</h3>
+                <p>Which hotel searches get plenty of views but few clicks? I built Searchfold to find missed clicks, check landing pages and turn the findings into an SEO plan.</p>
+                <div class="tags"><span>Search Console</span><span>On-page SEO</span><span>Search intent</span></div>
+                <div class="links">
+                  <button data-study>Case study →</button>
+                  <a href="searchfold.html" target="_blank" rel="noopener">Try the tool ↗</a>
+                  <a href="mailto:yogeshgupta1523@gmail.com?subject=SEO%20audit%20enquiry">Request an audit ↗</a>
+                </div>
+              </div>
+              <template>
+                <p class="category">Digital marketing · Simulated Jaipur hotel</p>
+                <img src="assets/searchfold.png" alt="Example SEO metrics for the fictional Kesar Courtyard hotel">
+                <h3>Which search should I work on first?</h3>
+                <p>In the 28-day example, “boutique hotels in jaipur” generated 684 clicks from 26,896 impressions. That works out to a 2.54% click-through rate. A 5% scenario suggests 661 additional clicks if impressions hold steady. This is a planning estimate based on simulated data.</p>
+                <h3>What I would test</h3>
+                <p>First, check the actual search results and the landing page. If guests are comparing hotels, make room types, location and facilities easy to compare. Test one title change and track clicks and CTR for the next 28 days, checking position and seasonality before drawing conclusions.</p>
+                <h3>How I would report to a client</h3>
+                <p>Import a query export from Search Console and check the relevant page HTML. Each saved action includes the evidence, the change to try and its status. Export the shortlist as a CSV or print a PDF. The browser processes the data locally.</p>
+                <div class="links"><a href="searchfold.html" target="_blank" rel="noopener">Try Searchfold ↗</a><a href="mailto:yogeshgupta1523@gmail.com?subject=SEO%20audit%20enquiry">Discuss my website ↗</a></div>
+              </template>
+            </article>
             <article data-type="analytics">
               <button
                 class="screen"
